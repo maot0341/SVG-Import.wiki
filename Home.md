@@ -1,11 +1,16 @@
-# SVG-Import is a plugin for the CAD/CAM software CamBam.
+# SVG-Import
+... is a plugin for the CAD/CAM software _CamBam_.
 
-Drop the DLL-File into the plugin folder.
+Setup: drop the DLL-File into the plugin folder & restart app.
 
 Supported features:
 - rect, circle, line
-- path (simple vertices only)
-- transformations (scale, translate, viewbox)
+- path (simple line vertices only)
+- transformations (scale, translate, viewbox, cascaded)
 - units (metric only): mm, cm, dm, m
 - groups (are mapped to CamBam layers)
-- id's (are mapped to CamBam tags)
+- tag-id (are mapped to CamBam object notes)
+
+The projecet:
+- C# source code
+- IDE MonoDevelop v5.10
