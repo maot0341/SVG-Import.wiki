@@ -1,6 +1,6 @@
 # SVG-Import
 SVG-Import is a plugin for the CAD/CAM software _CamBam_.
-It's a new file handler for SVG files. (Drag/drop or File/Open).
+It add a file handler for SVG files. (Drag/drop or File/Open).
 
 Setup: drop the DLL-File into the plugin folder & restart app.
 
