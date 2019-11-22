@@ -8,7 +8,7 @@ Supported features:
 - rect, circle, line, path
 - transformations (scale, translate, viewbox, composites)
 - units (metric only): mm, cm, dm, m
-- groups (mapped to CamBam layers)
+- groups (~~mapped to CamBam layers~~)
 - tag-id (mapped to CamBam object notes)
 
 Limitations:
