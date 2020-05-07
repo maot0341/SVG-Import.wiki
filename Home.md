@@ -13,7 +13,7 @@ Supported features:
 
 Limitations:
 - path: arc with aspect ratio=1 only. (circle, not ellipse)
-- path: bezier continuations [s,S,t,T] not (yet) supported.
+- path: bezier continuations [t,T] not (yet) supported.
 
 The projecet:
 - C# source code
